@@ -9,6 +9,6 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-      statuses: write
       checks: read
-    secrets: inherit
+    secrets:
+      GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY: ${{ secrets.GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY }}
