@@ -38,7 +38,7 @@ Modules are sourced by git URL with a pinned ref:
 
 ```hcl
 module "tf_role" {
-  source = "git::https://github.com/dryvist/tofu-aws-templates.git//modules/iam?ref=<release tag>"
+  source = "git::https://github.com/jpe-opentofu/tf-aws-templates.git//modules/iam?ref=<release tag>"
 }
 ```
 
