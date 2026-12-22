@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/dryvist/tofu-aws-templates/compare/v0.3.1...v0.3.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* drop a retired account name from the first-party owner list ([#63](https://github.com/dryvist/tofu-aws-templates/issues/63)) ([a713ae5](https://github.com/dryvist/tofu-aws-templates/commit/a713ae5dff60bce19aa76983034d72dde56a1eaf))
+
 ## [0.3.1](https://github.com/dryvist/tofu-aws-templates/compare/v0.3.0...v0.3.1) (2026-12-12)
 
 
