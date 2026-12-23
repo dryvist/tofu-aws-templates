@@ -34,7 +34,7 @@ jobs:
     with:
       profile: tofu
       tofu_working_directories: '["foundation","modules/iam","modules/storage","examples/complete"]'
-      tofu_ci: true
+      tofu_test: true
       filters: |
         markdown:
           - '**.md'
