@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/dryvist/tofu-aws-templates/compare/v0.3.2...v0.4.0) (2026-12-23)
+
+
+### Features
+
+* **ci:** run the OpenTofu tests with the shared workflow ([#65](https://github.com/dryvist/tofu-aws-templates/issues/65)) ([bc45a25](https://github.com/dryvist/tofu-aws-templates/commit/bc45a25b29bd127257fc2afdb0a3f44f4b8d66b5))
+
 ## [0.3.2](https://github.com/dryvist/tofu-aws-templates/compare/v0.3.1...v0.3.2) (2026-12-22)
 
 
