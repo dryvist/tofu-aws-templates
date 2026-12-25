@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/dryvist/tofu-aws-templates/compare/v0.4.0...v0.4.1) (2026-12-25)
+
+
+### CI
+
+* call the shared workflows at v4 ([#67](https://github.com/dryvist/tofu-aws-templates/issues/67)) ([f266f8f](https://github.com/dryvist/tofu-aws-templates/commit/f266f8fbfff05e0a7b0b93fdf869bb123117df17))
+
 ## [0.4.0](https://github.com/dryvist/tofu-aws-templates/compare/v0.3.2...v0.4.0) (2026-12-23)
 
 
