@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/dryvist/tofu-aws-templates/compare/v0.4.1...v0.4.2) (2026-12-30)
+
+
+### CI
+
+* state the own-repository condition in the repair caller ([#70](https://github.com/dryvist/tofu-aws-templates/issues/70)) ([bbaa70d](https://github.com/dryvist/tofu-aws-templates/commit/bbaa70d4c932e30fc36f2ac2f3df7a066e9a130d))
+
 ## [0.4.1](https://github.com/dryvist/tofu-aws-templates/compare/v0.4.0...v0.4.1) (2026-12-25)
 
 
