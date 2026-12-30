@@ -27,6 +27,7 @@ concurrency:
 
 jobs:
   ci-suite:
+    if: github.event.workflow_run.head_repository.full_name == github.repository
     uses: JacobPEvans/.github-ai/.github/workflows/suite-ci.yml@v4
     with:
       runner_label: review
